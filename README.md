@@ -24,7 +24,7 @@ I live on a network I don't control, so the main goal was simple: nothing on the
 - UFW: deny all incoming, allow only on the `tailscale0` interface
 - SSH: key-only login, password authentication disabled
 - Unattended security updates
-- Secrets live in a `.env` file that is not in this repo
+- Real passwords and Wi-Fi details are kept out of this repo
 
 ## Repo layout
 
@@ -35,8 +35,7 @@ homelab/
 │   ├── troubleshooting.md    what broke and how I fixed it
 │   └── architecture.md       how the pieces connect
 ├── pihole/
-│   ├── docker-compose.yml
-│   └── .env.example
+│   └── docker-compose.yml
 └── system/
     ├── battery-limit.service
     └── docker-tailscale-wait.conf

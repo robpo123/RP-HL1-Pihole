@@ -1,0 +1,15 @@
+services:
+  pihole:
+    image: pihole/pihole:latest
+    container_name: pihole
+    restart: unless-stopped
+    ports:
+      - "100.x.x.x:x:x/tcp"
+      - "100.x.x.x:x:x/udp"
+      - "100.x.x.x:8080:80/tcp"
+    environment:
+      TZ: "America/New_York"
+      FTLCONF_webserver_api_password: "xxxxxxxx"
+      FTLCONF_dns_listeningMode: "all"
+    volumes:
+      - ./etc-pihole:/etc/pihole

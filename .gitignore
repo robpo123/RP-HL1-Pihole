@@ -1,0 +1,5 @@
+.env
+etc-pihole/
+*.key
+id_*
+!*.pub
